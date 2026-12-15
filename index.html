@@ -222,7 +222,8 @@
         <nav class="hidden lg:flex items-center gap-7 text-sm font-bold text-silverMuted">
           <a href="#hero" class="hover:text-cyanGlow transition-colors py-2">الرئيسية</a>
           <a href="#services" class="hover:text-cyanGlow transition-colors py-2">خدمات بلانكا</a>
-          <a href="#properties" class="hover:text-cyanGlow transition-colors py-2">الوحدات والسيارات</a>
+          <a href="#real-estate" class="hover:text-cyanGlow transition-colors py-2">العقارات والتشطيبات</a>
+          <a href="#cars" class="hover:text-cyanGlow transition-colors py-2">إيجار السيارات</a>
           <a href="#why-blanca" class="hover:text-cyanGlow transition-colors py-2">لماذا بلانكا؟</a>
           <a href="#management" class="hover:text-cyanGlow transition-colors py-2">الإدارة والموقع GPS</a>
         </nav>
@@ -251,7 +252,8 @@
       <div class="px-4 pt-3 pb-5 space-y-2">
         <a href="#hero" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-white hover:bg-navyCard">الرئيسية</a>
         <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">خدمات بلانكا</a>
-        <a href="#properties" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">الوحدات والسيارات</a>
+        <a href="#real-estate" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">العقارات والتشطيبات</a>
+        <a href="#cars" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">إيجار السيارات</a>
         <a href="#why-blanca" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">لماذا بلانكا؟</a>
         <a href="#management" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold text-silverMuted hover:bg-navyCard">الإدارة والموقع GPS</a>
       </div>
@@ -279,7 +281,7 @@
         <div class="lg:col-span-7 space-y-7 text-right">
           <div class="fade-step-1 inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-navySurface/90 border border-cyanBrand/40 text-xs sm:text-sm font-extrabold text-cyanGlow shadow-cyanPulse">
             <span class="w-2.5 h-2.5 rounded-full bg-cyanGlow animate-ping"></span>
-            <span>زهراء مدينة نصر • شارع السلاب الرئيسي </span>
+            <span>زهراء مدينة نصر • شارع السلاب الرئيسي</span>
           </div>
 
           <h1 class="fade-step-2 text-4xl sm:text-6xl lg:text-[4rem] font-black leading-[1.15] tracking-tight text-white">
@@ -294,65 +296,121 @@
           </p>
 
           <div class="fade-step-4 flex flex-wrap items-center gap-4 pt-2">
-            <a href="#properties" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl text-sm sm:text-base font-black blanca-btn">
-              <span>استكشف العروض المتاحة</span>
+            <a href="#real-estate" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl text-sm sm:text-base font-black blanca-btn">
+              <span>قسم العقارات والتشطيبات</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
               </svg>
             </a>
 
-            <a href="#management" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl text-sm sm:text-base font-extrabold border border-cyanBrand/45 bg-navySurface/80 text-white hover:border-cyanGlow transition-all">
-              <span>أرقام الإدارة والموقع</span>
+            <a href="#cars" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl text-sm sm:text-base font-extrabold border border-cyanBrand/45 bg-navySurface/80 text-white hover:border-cyanGlow transition-all">
+              <span>قسم إيجار السيارات 🚘</span>
             </a>
           </div>
         </div>
 
-        <!-- بطاقة تفاعلية مستوحاة من تصميم الكارت الرسمي للمكتب -->
+        <!-- بطاقة كارت بلانكا التفاعلية في الهيرو -->
         <div class="lg:col-span-5 fade-step-3">
-          <div class="relative rounded-3xl overflow-hidden border border-cyanBrand/40 cinematic-glass p-7 sm:p-8 shadow-cinematic">
-            <!-- شريط هندسي أزرق مثل الكارت -->
-            <div class="absolute top-0 left-0 w-32 h-full bg-gradient-to-b from-cyanGlow/25 via-cyanBrand/15 to-transparent pointer-events-none chevron-accent"></div>
-
-            <div class="relative z-10 space-y-6">
-              <div class="border-b border-cyanBrand/25 pb-4">
-                <h2 class="text-3xl font-black text-white tracking-wide">بلانكــــا</h2>
-                <p class="text-sm font-bold text-cyanGlow mt-1">للتسويق العقاري</p>
-                <p class="text-xs font-extrabold text-silverMuted mt-1">تمليك - إيجار - إيجار سيارات</p>
+          <div class="relative rounded-3xl cinematic-glass border border-cyanBrand/35 p-7 sm:p-8 shadow-cinematic overflow-hidden">
+            <div class="absolute -top-12 -left-12 w-36 h-36 rounded-full bg-cyanBrand/20 blur-2xl"></div>
+            <div class="flex items-center justify-between border-b border-cyanBrand/20 pb-5 mb-5">
+              <div>
+                <span class="text-[11px] font-extrabold text-cyanGlow uppercase tracking-widest">BLANCA REAL ESTATE</span>
+                <h2 class="text-xl font-black text-white mt-0.5">بلانكا للتسويق العقاري</h2>
               </div>
+              <span class="px-3 py-1 rounded-full text-xs font-black bg-cyanBrand/20 text-cyanGlow">زهراء مدينة نصر</span>
+            </div>
 
-              <!-- بيانات الإدارة من الكارت -->
-              <div class="space-y-4">
-                <div class="p-4 rounded-2xl bg-navyDeep/80 border border-cyanBrand/25 hover:border-cyanGlow/60 transition-all">
-                  <div class="flex items-center justify-between">
-                    <span class="text-sm font-black text-white">عبد الرحمن غالي</span>
-                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-cyanBrand/20 text-cyanGlow">إدارة</span>
-                  </div>
-                  <div class="mt-2.5 flex flex-wrap gap-3 text-xs sm:text-sm font-extrabold text-cyanGlow" dir="ltr">
-                    <a href="tel:01155851718" class="hover:underline">📞 01155851718</a>
-                    <a href="tel:01126610007" class="hover:underline">📞 01126610007</a>
-                  </div>
-                </div>
-
-                <div class="p-4 rounded-2xl bg-navyDeep/80 border border-cyanBrand/25 hover:border-cyanGlow/60 transition-all">
-                  <div class="flex items-center justify-between">
-                    <span class="text-sm font-black text-white">محمد حجازي</span>
-                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-cyanBrand/20 text-cyanGlow">إدارة</span>
-                  </div>
-                  <div class="mt-2.5 text-xs sm:text-sm font-extrabold text-cyanGlow" dir="ltr">
-                    <a href="tel:01009500535" class="hover:underline">📞 01009500535</a>
-                  </div>
-                </div>
+            <div class="space-y-3 text-xs sm:text-sm">
+              <div class="flex items-center justify-between p-3 rounded-2xl bg-navyDeep/80 border border-cyanBrand/20">
+                <span class="text-silverMuted font-bold">أ. عبد الرحمن غالي</span>
+                <a href="tel:01155851718" class="font-black text-cyanGlow hover:underline" dir="ltr">01155851718</a>
               </div>
-
-              <div class="flex items-center gap-2.5 pt-2 text-xs sm:text-sm font-bold text-white">
-                <span class="w-8 h-8 rounded-xl bg-cyanBrand/20 text-cyanGlow flex items-center justify-center shrink-0">📍</span>
-                <span>شارع السلاب الرئيسي — زهراء مدينة نصر</span>
+              <div class="flex items-center justify-between p-3 rounded-2xl bg-navyDeep/80 border border-cyanBrand/20">
+                <span class="text-silverMuted font-bold">أ. محمد حجازي</span>
+                <a href="tel:01009500535" class="font-black text-cyanGlow hover:underline" dir="ltr">01009500535</a>
               </div>
+              <div class="flex items-center justify-between p-3 rounded-2xl bg-navyDeep/80 border border-cyanBrand/20">
+                <span class="text-silverMuted font-bold">المقر الرسمي</span>
+                <span class="font-extrabold text-white">ش السلاب الرئيسي — زهراء مدينة نصر</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 mt-6">
+              <a href="#real-estate" class="text-center py-3 rounded-xl text-xs font-black blanca-btn">تصفح العقارات</a>
+              <a href="#cars" class="text-center py-3 rounded-xl text-xs font-extrabold border border-cyanBrand/40 bg-navyDeep text-white hover:border-cyanGlow transition-all">تصفح السيارات</a>
             </div>
           </div>
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. القسم الأول: العقارات والتشطيبات (تمليك - إيجار - تشطيب) ==================== -->
+  <section id="real-estate" class="py-20 bg-navyDeep reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-extrabold tracking-widest uppercase text-cyanGlow">القسم الأول • القطاع العقاري</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-black text-white">العقارات والتشطيبات (تمليك • إيجار • تشطيب)</h2>
+        </div>
+
+        <div id="realEstateFilterBar" class="inline-flex flex-wrap gap-2 p-1.5 rounded-2xl bg-navySurface border border-cyanBrand/25">
+          <button type="button" data-re-filter="all" class="re-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-cyanBrand text-navyDeep">الكل</button>
+          <button type="button" data-re-filter="sale" class="re-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">تمليك</button>
+          <button type="button" data-re-filter="rent" class="re-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">إيجار عقاري</button>
+          <button type="button" data-re-filter="finishing" class="re-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">تشطيبات</button>
+        </div>
+      </div>
+
+      <!-- البحث الذكي للعقارات -->
+      <div class="mb-9 rounded-2xl cinematic-glass border border-cyanBrand/25 p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 items-end shadow-cinematic">
+        <div>
+          <label for="searchAreaInput" class="block text-xs font-bold text-cyanGlow mb-1.5">المنطقة أو الحي</label>
+          <input type="text" id="searchAreaInput" placeholder="زهراء مدينة نصر، التجمع، المعادي..." class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none" />
+        </div>
+        <div>
+          <label for="maxBudgetInput" class="block text-xs font-bold text-cyanGlow mb-1.5">أقصى ميزانية (ج.م)</label>
+          <input type="number" id="maxBudgetInput" placeholder="مثال: 4000000" class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none" />
+        </div>
+        <div>
+          <label for="statusFilterSelect" class="block text-xs font-bold text-cyanGlow mb-1.5">حالة الوحدة</label>
+          <select id="statusFilterSelect" class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none">
+            <option value="all">جميع الحالات</option>
+            <option value="available">متاح حالياً</option>
+            <option value="reserved">محجوز</option>
+          </select>
+        </div>
+        <button type="button" id="resetSmartSearchBtn" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold border border-cyanBrand/40 bg-navyDeep text-white hover:border-cyanGlow transition-all">
+          إعادة ضبط البحث
+        </button>
+      </div>
+
+      <div id="propertiesLoader" class="text-center py-10 text-silverMuted text-sm">جاري تحميل العروض العقارية...</div>
+      <div id="realEstateGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 4.5. القسم الثاني المستقل: إيجار السيارات الفاخرة ==================== -->
+  <section id="cars" class="py-20 bg-navySurface/60 border-t border-cyanBrand/20 reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-extrabold tracking-widest uppercase text-cyanGlow">القسم الثاني • أسطول السيارات</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-black text-white">إيجار السيارات الحديثة والفاخرة</h2>
+          <p class="text-xs sm:text-sm text-silverMuted mt-2">تأجير يومي وشهري ولرجال الأعمال والزفاف بأحدث الموديلات وتسليم فوري.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <input type="text" id="searchCarInput" placeholder="ابحث باسم أو موديل السيارة..." class="px-4 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/30 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none" />
+          <button type="button" onclick="window.openWhatsAppWithNumber('201126610007', 'أهلاً مكتب بلانكا — قسم إيجار السيارات، أرغب في الاستفسار عن الموديلات المتاحة.')" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black blanca-btn">
+            حجز سيارة فوري 🚘
+          </button>
+        </div>
+      </div>
+
+      <div id="carsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     </div>
   </section>
 
@@ -400,52 +458,7 @@
     </div>
   </section>
 
-  <!-- ==================== 4. معرض الوحدات والسيارات + البحث الذكي ==================== -->
-  <section id="properties" class="py-20 bg-navyDeep reveal-section">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div>
-          <span class="text-xs font-extrabold tracking-widest uppercase text-cyanGlow">عروض بلانكا الحصرية</span>
-          <h2 class="mt-2 text-2xl sm:text-4xl font-black text-white">وحدات تمليك وإيجار وسيارات متاحة</h2>
-        </div>
-
-        <div id="filterBar" class="inline-flex flex-wrap gap-2 p-1.5 rounded-2xl bg-navySurface border border-cyanBrand/25">
-          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-cyanBrand text-navyDeep">الكل</button>
-          <button type="button" data-filter="sale" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">تمليك</button>
-          <button type="button" data-filter="rent" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">إيجار عقاري</button>
-          <button type="button" data-filter="car" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-silverMuted hover:text-white">إيجار سيارات</button>
-        </div>
-      </div>
-
-      <!-- البحث الذكي -->
-      <div class="mb-9 rounded-2xl cinematic-glass border border-cyanBrand/25 p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 items-end shadow-cinematic">
-        <div>
-          <label for="searchAreaInput" class="block text-xs font-bold text-cyanGlow mb-1.5">المنطقة أو الموديل</label>
-          <input type="text" id="searchAreaInput" placeholder="زهراء مدينة نصر، التجمع، سيارة..." class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none" />
-        </div>
-        <div>
-          <label for="maxBudgetInput" class="block text-xs font-bold text-cyanGlow mb-1.5">أقصى ميزانية (ج.م)</label>
-          <input type="number" id="maxBudgetInput" placeholder="مثال: 4000000" class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none" />
-        </div>
-        <div>
-          <label for="statusFilterSelect" class="block text-xs font-bold text-cyanGlow mb-1.5">الحالة</label>
-          <select id="statusFilterSelect" class="w-full px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-xs sm:text-sm focus:border-cyanGlow focus:outline-none">
-            <option value="all">جميع الحالات</option>
-            <option value="available">متاح حالياً</option>
-            <option value="reserved">محجوز</option>
-          </select>
-        </div>
-        <button type="button" id="resetSmartSearchBtn" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold border border-cyanBrand/40 bg-navyDeep text-white hover:border-cyanGlow transition-all">
-          إعادة ضبط البحث
-        </button>
-      </div>
-
-      <div id="propertiesLoader" class="text-center py-10 text-silverMuted text-sm">جاري تحميل العروض...</div>
-      <div id="propertiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
-    </div>
-  </section>
-
-  <!-- ==================== 5. قسم لماذا بلانكا؟ وتجربة VIP السينمائية (بديل الحاسبة) ==================== -->
+  <!-- ==================== 5. قسم لماذا بلانكا؟ وتجربة VIP السينمائية ==================== -->
   <section id="why-blanca" class="py-20 bg-navySurface border-y border-cyanBrand/15 reveal-section">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -608,8 +621,8 @@
         </div>
         <div class="relative w-full h-72 sm:h-96 bg-navyDeep">
           <iframe
-            title="موقع مكتب بلانكا للتسويق العقاري - شارع أحمد السلاب زهراء مدينة نصر"
-            src="https://maps.google.com/maps?q=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%A8%20%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            title="موقع مكتب بلانكا للتسويق العقاري - شارع السلاب الرئيسي زهراء مدينة نصر"
+            src="https://maps.google.com/maps?q=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%20%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1&t=&z=16&ie=UTF8&iwloc=&output=embed"
             class="w-full h-full border-0 filter contrast-105"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
@@ -632,7 +645,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silverMuted">
       <div>
         <span class="font-black text-white text-sm">بلانكا للتسويق العقاري</span>
-        <span> • تمليك - إيجار - إيجار سيارات | ش أحمد السلاب - زهراء مدينة نصر</span>
+        <span> • تمليك - إيجار - إيجار سيارات | ش السلاب الرئيسي - زهراء مدينة نصر</span>
       </div>
       <p>جميع الحقوق محفوظة © 2026 BLANCA</p>
     </div>
@@ -678,18 +691,22 @@
 
       <div class="p-6 overflow-y-auto space-y-7">
         <!-- بطاقات إحصاءات سريعة داخل لوحة الإدارة -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
           <div class="rounded-2xl bg-navySurface border border-cyanBrand/25 p-4">
-            <p class="text-xs text-silverMuted font-bold">إجمالي العروض المنشورة</p>
+            <p class="text-xs text-silverMuted font-bold">إجمالي العروض</p>
             <p id="statTotalItems" class="text-2xl font-black text-white mt-1">0</p>
           </div>
-          <div class="rounded-2xl bg-navySurface border border-emerald-400/25 p-4">
-            <p class="text-xs text-emerald-300 font-bold">العروض المتاحة حالياً</p>
-            <p id="statAvailableItems" class="text-2xl font-black text-emerald-300 mt-1">0</p>
+          <div class="rounded-2xl bg-navySurface border border-cyanBrand/25 p-4">
+            <p class="text-xs text-cyanGlow font-bold">قسم العقارات والتشطيبات</p>
+            <p id="statRealEstateItems" class="text-2xl font-black text-cyanGlow mt-1">0</p>
           </div>
-          <div class="rounded-2xl bg-navySurface border border-cyanGlow/25 p-4">
-            <p class="text-xs text-cyanGlow font-bold">عروض مزودة بفيديو</p>
-            <p id="statVideoItems" class="text-2xl font-black text-cyanGlow mt-1">0</p>
+          <div class="rounded-2xl bg-navySurface border border-cyanBrand/25 p-4">
+            <p class="text-xs text-cyanGlow font-bold">قسم إيجار السيارات</p>
+            <p id="statCarItems" class="text-2xl font-black text-cyanGlow mt-1">0</p>
+          </div>
+          <div class="rounded-2xl bg-navySurface border border-emerald-400/25 p-4">
+            <p class="text-xs text-emerald-300 font-bold">المتاح حالياً</p>
+            <p id="statAvailableItems" class="text-2xl font-black text-emerald-300 mt-1">0</p>
           </div>
         </div>
 
@@ -699,9 +716,10 @@
             <input type="hidden" id="editPropertyId" />
             <input type="text" id="propTitle" required placeholder="العنوان (مثال: شقة 165م زهراء مدينة نصر)" class="px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-sm" />
             <select id="propType" class="px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-sm">
-              <option value="sale">تمليك</option>
-              <option value="rent">إيجار عقاري</option>
-              <option value="car">إيجار سيارات</option>
+              <option value="sale">عقارات — تمليك</option>
+              <option value="rent">عقارات — إيجار</option>
+              <option value="finishing">عقارات — تشطيبات</option>
+              <option value="car">سيارات — إيجار سيارات</option>
             </select>
             <select id="propStatus" class="px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-sm">
               <option value="available">متاح حالياً</option>
@@ -739,29 +757,44 @@
               </div>
             </div>
 
-            <textarea id="propDesc" rows="2" placeholder="تفاصيل العرض ومميزاته" class="md:col-span-3 px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-sm"></textarea>
+            <textarea id="propDesc" rows="2" placeholder="وصف تفصيلي للعقار أو السيارة" class="md:col-span-3 px-3.5 py-2.5 rounded-xl bg-navyDeep border border-cyanBrand/25 text-white text-sm"></textarea>
+
             <div class="md:col-span-3 flex flex-wrap items-center gap-3">
               <button type="submit" class="px-6 py-2.5 rounded-xl text-xs font-black blanca-btn">حفظ ونشر العرض</button>
-              <button type="button" id="cancelEditBtn" onclick="window.resetAdminForm()" class="hidden px-4 py-2.5 rounded-xl text-xs bg-navyDeep text-silverMuted border border-cyanBrand/25">إلغاء التعديل</button>
-              <span id="adminStatusMsg" class="text-xs text-cyanGlow font-bold"></span>
+              <button type="button" id="cancelEditBtn" onclick="window.resetAdminForm()" class="hidden px-4 py-2.5 rounded-xl text-xs font-bold border border-cyanBrand/35 text-silverMuted hover:text-white">إلغاء التعديل</button>
+              <span id="adminStatusMsg" class="text-xs font-bold text-cyanGlow"></span>
             </div>
           </form>
         </div>
 
-        <div class="overflow-x-auto">
-          <table class="w-full text-right text-xs">
-            <thead class="text-silverMuted border-b border-cyanBrand/20">
-              <tr>
-                <th class="py-2">العرض</th>
-                <th class="py-2">القسم</th>
-                <th class="py-2">الحالة</th>
-                <th class="py-2">الوسائط</th>
-                <th class="py-2">السعر</th>
-                <th class="py-2">إجراءات</th>
-              </tr>
-            </thead>
-            <tbody id="adminPropertiesTableBody" class="divide-y divide-cyanBrand/10 text-white"></tbody>
-          </table>
+        <div class="space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <h4 class="text-sm font-black text-white">إدارة العروض المنشورة وتحديث الحالة الفوري</h4>
+            <div class="flex flex-wrap gap-2">
+              <input type="text" id="adminSearchInput" placeholder="بحث داخل العروض..." class="px-3 py-1.5 rounded-xl bg-navySurface border border-cyanBrand/25 text-white text-xs focus:border-cyanGlow focus:outline-none" />
+              <select id="adminCategoryFilter" class="px-3 py-1.5 rounded-xl bg-navySurface border border-cyanBrand/25 text-white text-xs focus:border-cyanGlow focus:outline-none">
+                <option value="all">جميع الأقسام</option>
+                <option value="realestate">العقارات والتشطيبات</option>
+                <option value="car">إيجار السيارات</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-cyanBrand/20 bg-navySurface/40 p-3">
+            <table class="w-full text-right text-xs">
+              <thead class="text-silverMuted border-b border-cyanBrand/20">
+                <tr>
+                  <th class="py-2.5 px-2">العرض</th>
+                  <th class="py-2.5 px-2">القسم</th>
+                  <th class="py-2.5 px-2">تغيير الحالة السريع</th>
+                  <th class="py-2.5 px-2">الوسائط</th>
+                  <th class="py-2.5 px-2">السعر</th>
+                  <th class="py-2.5 px-2">إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="adminPropertiesTableBody" class="divide-y divide-cyanBrand/10 text-white"></tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
@@ -794,7 +827,7 @@
         type: 'sale',
         typeLabel: 'تمليك',
         status: 'available',
-        location: 'بالقرب من شارع أحمد السلاب — زهراء مدينة نصر',
+        location: 'بالقرب من شارع السلاب الرئيسي — زهراء مدينة نصر',
         price: '3,450,000',
         priceUnit: 'ج.م',
         specs: '175 م² • 3 غرف • 2 حمام • ألترا لوكس',
@@ -839,6 +872,24 @@
         ],
         description: 'سيارة فاخرة بحالة الزيرو من أسطول بلانكا لإيجار السيارات، شاملة التأمين وخصومات خاصة للمدد الطويلة.',
         createdAt: 1700000003
+      },
+      {
+        id: 'BL-204',
+        title: 'تشطيب ألترا مودرن متكامل — شقة 180م زهراء مدينة نصر',
+        type: 'finishing',
+        typeLabel: 'تشطيبات',
+        status: 'available',
+        location: 'شارع السلاب الرئيسي — زهراء مدينة نصر',
+        price: 'حسب الباقة',
+        priceUnit: 'معاينة مجانية',
+        specs: 'تصميم 3D • إشراف هندسي • تسليم مفتاح',
+        image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80',
+        images: [
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80'
+        ],
+        description: 'تنفيذ تشطيبات الشقق والعيادات والمكاتب بأعلى جودة خامات وجداول زمنية دقيقة تحت إشراف مهندسي بلانكا.',
+        createdAt: 1700000004
       }
     ];
 
@@ -846,13 +897,12 @@
     let auth = null;
     let currentUser = null;
     let items = [...SEED_ITEMS];
-    let currentFilter = 'all';
+    let currentRealEstateFilter = 'all';
     let currentUploadedGallery = [];
     let currentAttachedVideo = '';
     let modalGalleryImages = [];
     let modalGalleryIndex = 0;
 
-    // دوال حماية وتأمين النصوص والروابط ضد ثغرات XSS
     function escapeHTML(str) {
       return String(str ?? '')
         .replace(/&/g, '&amp;')
@@ -863,12 +913,10 @@
     }
 
     function sanitizeMediaUrl(url, fallback = DEFAULT_IMAGE) {
-      const raw = String(url ?? '').trim();
-      if (!raw) return fallback;
-      if (/^https?:\/\//i.test(raw)) return escapeHTML(raw);
-      if (/^data:(image\/(jpeg|jpg|png|webp|gif)|video\/(mp4|webm|ogg));base64,/i.test(raw)) {
-        return raw;
-      }
+      const clean = String(url || '').trim();
+      if (!clean) return fallback;
+      if (clean.startsWith('data:image/') || clean.startsWith('data:video/')) return clean;
+      if (/^https?:\/\//i.test(clean)) return clean;
       return fallback;
     }
 
@@ -881,29 +929,124 @@
     }
 
     function getYouTubeEmbedUrl(url) {
-      if (!url) return null;
-      const match = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,15})/);
-      return match && match[1] ? `https://www.youtube.com/embed/${encodeURIComponent(match[1])}` : null;
+      const match = String(url || '').match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      return match ? `https://www.youtube.com/embed/${match[1]}` : null;
     }
 
-    function renderVideoPreview(videoSource) {
+    function renderVideoPreview(videoSrc) {
       const box = document.getElementById('videoPreviewBox');
       const container = document.getElementById('videoPreviewContainer');
       if (!box || !container) return;
-      if (!videoSource) {
+      if (!videoSrc) {
         box.classList.add('hidden');
         container.innerHTML = '';
         return;
       }
+      const yt = getYouTubeEmbedUrl(videoSrc);
+      const safeVid = sanitizeMediaUrl(videoSrc, '');
       box.classList.remove('hidden');
-      const ytEmbed = getYouTubeEmbedUrl(videoSource);
-      if (ytEmbed) {
-        container.innerHTML = `<iframe src="${ytEmbed}" class="w-full h-48 rounded-lg" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-      } else {
-        const safeVid = sanitizeMediaUrl(videoSource, '');
-        container.innerHTML = safeVid
-          ? `<video src="${safeVid}" controls class="w-full max-h-56 rounded-lg mx-auto"></video>`
-          : '';
+      container.innerHTML = yt
+        ? `<iframe src="${yt}" class="w-full h-44 rounded-lg" allowfullscreen></iframe>`
+        : `<video src="${safeVid}" controls class="w-full max-h-44 rounded-lg mx-auto"></video>`;
+    }
+
+    function renderCardHTML(item) {
+      const albumCount = Array.isArray(item.images) && item.images.length > 0 ? item.images.length : 1;
+      const hasVideo = Boolean(item.video);
+      const st = getStatusBadge(item.status || 'available');
+      const safeId = escapeHTML(item.id);
+      const safeTitle = escapeHTML(item.title);
+      const safeLocation = escapeHTML(item.location);
+      const safeTypeLabel = escapeHTML(item.typeLabel);
+      const safeSpecs = escapeHTML(item.specs || '');
+      const safePrice = escapeHTML(item.price);
+      const safeUnit = escapeHTML(item.priceUnit);
+      const safeImg = sanitizeMediaUrl(item.image);
+      return `
+        <article class="cinematic-glass rounded-3xl border border-cyanBrand/25 overflow-hidden hover:border-cyanGlow/70 transition-all flex flex-col shadow-cinematic group">
+          <div class="relative h-60 overflow-hidden">
+            <img src="${safeImg}" alt="${safeTitle}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='${DEFAULT_IMAGE}'" />
+            <span class="absolute top-3 right-3 px-3.5 py-1 rounded-full text-xs font-black bg-cyanBrand text-navyDeep">
+              ${safeTypeLabel}
+            </span>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-extrabold backdrop-blur-md ${st.cls}">
+              ${st.label}
+            </span>
+            <div class="absolute bottom-3 left-3 flex items-center gap-1.5">
+              ${albumCount > 1 ? `<span class="px-2.5 py-1 rounded-lg bg-navyDeep/85 text-[11px] font-bold text-cyanGlow border border-cyanBrand/35">${albumCount} صور</span>` : ''}
+              ${hasVideo ? `<span class="px-2.5 py-1 rounded-lg bg-cyanBrand/90 text-[11px] font-black text-navyDeep">▶ فيديو</span>` : ''}
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <p class="text-xs text-cyanGlow font-bold mb-1">${safeLocation}</p>
+              <h3 class="text-lg font-extrabold text-white leading-snug">${safeTitle}</h3>
+            </div>
+            <div class="text-xs text-silverMuted border-y border-cyanBrand/15 py-2.5 font-semibold">
+              ${safeSpecs}
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <div>
+                <span class="text-xl font-black blanca-gradient-text">${safePrice}</span>
+                <span class="text-xs text-silverMuted"> ${safeUnit}</span>
+              </div>
+              <div class="flex gap-1.5">
+                <button type="button" onclick="window.openPropertyModal('${safeId}')" class="px-3 py-2 rounded-xl text-xs font-bold border border-cyanBrand/35 text-white hover:border-cyanGlow">التفاصيل</button>
+                <button type="button" onclick="window.inquireItemViaWhatsApp('${safeId}')" class="px-3.5 py-2 rounded-xl text-xs font-black blanca-btn">واتساب</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderProperties() {
+      const reGrid = document.getElementById('realEstateGrid');
+      const carsGrid = document.getElementById('carsGrid');
+      const loader = document.getElementById('propertiesLoader');
+      if (loader) loader.classList.add('hidden');
+
+      // 1. تصفية وعرض قسم العقارات والتشطيبات (sale, rent, finishing)
+      if (reGrid) {
+        const areaQuery = (document.getElementById('searchAreaInput')?.value || '').trim().toLowerCase();
+        const maxBudget = parseFloat(document.getElementById('maxBudgetInput')?.value || '0') || 0;
+        const statusFilter = document.getElementById('statusFilterSelect')?.value || 'all';
+
+        const filteredRealEstate = items.filter((item) => {
+          if (item.type === 'car') return false;
+          if (currentRealEstateFilter !== 'all' && item.type !== currentRealEstateFilter) return false;
+          if (statusFilter !== 'all' && (item.status || 'available') !== statusFilter) return false;
+          if (areaQuery) {
+            const hay = `${item.title || ''} ${item.location || ''} ${item.specs || ''}`.toLowerCase();
+            if (!hay.includes(areaQuery)) return false;
+          }
+          if (maxBudget > 0) {
+            const numericPrice = parseFloat(String(item.price || '0').replace(/[^0-9.]/g, '')) || 0;
+            if (numericPrice > 0 && numericPrice > maxBudget) return false;
+          }
+          return true;
+        });
+
+        reGrid.innerHTML = filteredRealEstate.length === 0
+          ? `<div class="col-span-full text-center py-12 text-silverMuted">لا توجد وحدات عقارية أو تشطيبات مطابقة لبحثك حالياً.</div>`
+          : filteredRealEstate.map(renderCardHTML).join('');
+      }
+
+      // 2. تصفية وعرض قسم إيجار السيارات المستقل (car)
+      if (carsGrid) {
+        const carQuery = (document.getElementById('searchCarInput')?.value || '').trim().toLowerCase();
+        const filteredCars = items.filter((item) => {
+          if (item.type !== 'car') return false;
+          if (carQuery) {
+            const hay = `${item.title || ''} ${item.location || ''} ${item.specs || ''}`.toLowerCase();
+            if (!hay.includes(carQuery)) return false;
+          }
+          return true;
+        });
+
+        carsGrid.innerHTML = filteredCars.length === 0
+          ? `<div class="col-span-full text-center py-12 text-silverMuted">لا توجد سيارات مطابقة لبحثك حالياً.</div>`
+          : filteredCars.map(renderCardHTML).join('');
       }
     }
 
@@ -977,86 +1120,6 @@
       const msg = `أهلاً مكتب بلانكا للتسويق العقاري (زهراء مدينة نصر)، أستفسر عن:\n• ${item.title}\n• القسم: ${item.typeLabel}\n• السعر: ${item.price} ${item.priceUnit}`;
       window.openWhatsAppWithNumber('201155851718', msg);
     };
-
-    function renderProperties() {
-      const grid = document.getElementById('propertiesGrid');
-      const loader = document.getElementById('propertiesLoader');
-      if (!grid) return;
-      if (loader) loader.classList.add('hidden');
-
-      const areaQuery = (document.getElementById('searchAreaInput')?.value || '').trim().toLowerCase();
-      const maxBudget = parseFloat(document.getElementById('maxBudgetInput')?.value || '0') || 0;
-      const statusFilter = document.getElementById('statusFilterSelect')?.value || 'all';
-
-      const filtered = items.filter((item) => {
-        if (currentFilter !== 'all' && item.type !== currentFilter) return false;
-        if (statusFilter !== 'all' && (item.status || 'available') !== statusFilter) return false;
-        if (areaQuery) {
-          const hay = `${item.title || ''} ${item.location || ''} ${item.specs || ''}`.toLowerCase();
-          if (!hay.includes(areaQuery)) return false;
-        }
-        if (maxBudget > 0) {
-          const numericPrice = parseFloat(String(item.price || '0').replace(/[^0-9.]/g, '')) || 0;
-          if (numericPrice > 0 && numericPrice > maxBudget) return false;
-        }
-        return true;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full text-center py-12 text-silverMuted">لا توجد عروض مطابقة لبحثك حالياً.</div>`;
-        return;
-      }
-
-      grid.innerHTML = filtered.map((item) => {
-        const albumCount = Array.isArray(item.images) && item.images.length > 0 ? item.images.length : 1;
-        const hasVideo = Boolean(item.video);
-        const st = getStatusBadge(item.status || 'available');
-        const safeId = escapeHTML(item.id);
-        const safeTitle = escapeHTML(item.title);
-        const safeLocation = escapeHTML(item.location);
-        const safeTypeLabel = escapeHTML(item.typeLabel);
-        const safeSpecs = escapeHTML(item.specs || '');
-        const safePrice = escapeHTML(item.price);
-        const safeUnit = escapeHTML(item.priceUnit);
-        const safeImg = sanitizeMediaUrl(item.image);
-        return `
-        <article class="cinematic-glass rounded-3xl border border-cyanBrand/25 overflow-hidden hover:border-cyanGlow/70 transition-all flex flex-col shadow-cinematic group">
-          <div class="relative h-60 overflow-hidden">
-            <img src="${safeImg}" alt="${safeTitle}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='${DEFAULT_IMAGE}'" />
-            <span class="absolute top-3 right-3 px-3.5 py-1 rounded-full text-xs font-black bg-cyanBrand text-navyDeep">
-              ${safeTypeLabel}
-            </span>
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-extrabold backdrop-blur-md ${st.cls}">
-              ${st.label}
-            </span>
-            <div class="absolute bottom-3 left-3 flex items-center gap-1.5">
-              ${albumCount > 1 ? `<span class="px-2.5 py-1 rounded-lg bg-navyDeep/85 text-[11px] font-bold text-cyanGlow border border-cyanBrand/35">${albumCount} صور</span>` : ''}
-              ${hasVideo ? `<span class="px-2.5 py-1 rounded-lg bg-cyanBrand/90 text-[11px] font-black text-navyDeep">▶ فيديو</span>` : ''}
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-            <div>
-              <p class="text-xs text-cyanGlow font-bold mb-1">${safeLocation}</p>
-              <h3 class="text-lg font-extrabold text-white leading-snug">${safeTitle}</h3>
-            </div>
-            <div class="text-xs text-silverMuted border-y border-cyanBrand/15 py-2.5 font-semibold">
-              ${safeSpecs}
-            </div>
-            <div class="flex items-center justify-between gap-2 pt-1">
-              <div>
-                <span class="text-xl font-black blanca-gradient-text">${safePrice}</span>
-                <span class="text-xs text-silverMuted"> ${safeUnit}</span>
-              </div>
-              <div class="flex gap-1.5">
-                <button type="button" onclick="window.openPropertyModal('${safeId}')" class="px-3 py-2 rounded-xl text-xs font-bold border border-cyanBrand/35 text-white hover:border-cyanGlow">التفاصيل</button>
-                <button type="button" onclick="window.inquireItemViaWhatsApp('${safeId}')" class="px-3.5 py-2 rounded-xl text-xs font-black blanca-btn">واتساب</button>
-              </div>
-            </div>
-          </div>
-        </article>
-      `;
-      }).join('');
-    }
 
     function renderPropertyModalBody(item) {
       const activeImg = sanitizeMediaUrl(modalGalleryImages[modalGalleryIndex] || item.image || DEFAULT_IMAGE);
@@ -1148,35 +1211,74 @@
 
     function updateAdminStats() {
       const totalEl = document.getElementById('statTotalItems');
+      const reEl = document.getElementById('statRealEstateItems');
+      const carEl = document.getElementById('statCarItems');
       const availEl = document.getElementById('statAvailableItems');
-      const videoEl = document.getElementById('statVideoItems');
       if (totalEl) totalEl.textContent = String(items.length);
+      if (reEl) reEl.textContent = String(items.filter((i) => i.type !== 'car').length);
+      if (carEl) carEl.textContent = String(items.filter((i) => i.type === 'car').length);
       if (availEl) availEl.textContent = String(items.filter((i) => (i.status || 'available') === 'available').length);
-      if (videoEl) videoEl.textContent = String(items.filter((i) => Boolean(i.video)).length);
     }
+
+    window.quickChangeStatus = async function(id, newStatus) {
+      const allowed = ['available', 'reserved', 'closed'];
+      if (!allowed.includes(newStatus)) return;
+      const target = items.find((p) => p.id === id);
+      if (!target) return;
+      target.status = newStatus;
+      renderProperties();
+      renderAdminTable();
+      if (db && currentUser) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'properties', id), target);
+        } catch (err) {
+          console.error(err);
+        }
+      }
+    };
 
     function renderAdminTable() {
       updateAdminStats();
       const tbody = document.getElementById('adminPropertiesTableBody');
       if (!tbody) return;
-      tbody.innerHTML = items.map((item) => {
-        const imgsCount = Array.isArray(item.images) && item.images.length > 0 ? item.images.length : 1;
-        const vidLabel = item.video ? ' + فيديو' : '';
-        const safeId = escapeHTML(item.id);
-        return `
-        <tr>
-          <td class="py-3 font-bold">${escapeHTML(item.title)}</td>
-          <td class="py-3">${escapeHTML(item.typeLabel)}</td>
-          <td class="py-3">${getStatusBadge(item.status || 'available').label}</td>
-          <td class="py-3 text-cyanGlow font-semibold">${imgsCount} صور${vidLabel}</td>
-          <td class="py-3 text-cyanGlow font-bold">${escapeHTML(item.price)}</td>
-          <td class="py-3 space-x-2 space-x-reverse">
-            <button type="button" onclick="window.editProperty('${safeId}')" class="px-2.5 py-1 rounded bg-navySurface text-cyanGlow">تعديل</button>
-            <button type="button" onclick="window.deleteProperty('${safeId}')" class="px-2.5 py-1 rounded bg-rose-500/20 text-rose-400">حذف</button>
-          </td>
-        </tr>
-      `;
-      }).join('');
+      const q = (document.getElementById('adminSearchInput')?.value || '').trim().toLowerCase();
+      const cat = document.getElementById('adminCategoryFilter')?.value || 'all';
+      const filtered = items.filter((item) => {
+        if (cat === 'car' && item.type !== 'car') return false;
+        if (cat === 'realestate' && item.type === 'car') return false;
+        if (q) {
+          const hay = `${item.title || ''} ${item.location || ''} ${item.typeLabel || ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      tbody.innerHTML = filtered.length === 0
+        ? `<tr><td colspan="6" class="py-6 text-center text-silverMuted">لا توجد عروض مطابقة.</td></tr>`
+        : filtered.map((item) => {
+          const imgsCount = Array.isArray(item.images) && item.images.length > 0 ? item.images.length : 1;
+          const vidLabel = item.video ? ' + فيديو' : '';
+          const safeId = escapeHTML(item.id);
+          const curStatus = item.status || 'available';
+          return `
+          <tr>
+            <td class="py-3 px-2 font-bold">${escapeHTML(item.title)}</td>
+            <td class="py-3 px-2">${escapeHTML(item.typeLabel)}</td>
+            <td class="py-3 px-2">
+              <select onchange="window.quickChangeStatus('${safeId}', this.value)" class="px-2.5 py-1 rounded-lg bg-navyDeep border border-cyanBrand/30 text-white text-xs font-bold focus:border-cyanGlow focus:outline-none">
+                <option value="available" ${curStatus === 'available' ? 'selected' : ''}>متاح حالياً</option>
+                <option value="reserved" ${curStatus === 'reserved' ? 'selected' : ''}>محجوز</option>
+                <option value="closed" ${curStatus === 'closed' ? 'selected' : ''}>تم التنفيذ</option>
+              </select>
+            </td>
+            <td class="py-3 px-2 text-cyanGlow font-semibold">${imgsCount} صور${vidLabel}</td>
+            <td class="py-3 px-2 text-cyanGlow font-bold">${escapeHTML(item.price)}</td>
+            <td class="py-3 px-2 space-x-2 space-x-reverse">
+              <button type="button" onclick="window.editProperty('${safeId}')" class="px-2.5 py-1 rounded bg-navySurface text-cyanGlow border border-cyanBrand/25">تعديل</button>
+              <button type="button" onclick="window.deleteProperty('${safeId}')" class="px-2.5 py-1 rounded bg-rose-500/20 text-rose-400">حذف</button>
+            </td>
+          </tr>
+        `;
+        }).join('');
     }
 
     window.editProperty = function(id) {
@@ -1320,17 +1422,16 @@
           window.openAdminAuthModal();
         }
       });
-
-      // أزرار الفلترة والبحث
-      document.querySelectorAll('.filter-btn').forEach((btn) => {
+      // أزرار الفلترة والبحث لقسم العقارات والتشطيبات + بحث السيارات
+      document.querySelectorAll('.re-filter-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('.filter-btn').forEach((b) => {
+          document.querySelectorAll('.re-filter-btn').forEach((b) => {
             b.classList.remove('bg-cyanBrand', 'text-navyDeep', 'font-black');
             b.classList.add('text-silverMuted', 'font-bold');
           });
           btn.classList.add('bg-cyanBrand', 'text-navyDeep', 'font-black');
           btn.classList.remove('text-silverMuted', 'font-bold');
-          currentFilter = btn.dataset.filter;
+          currentRealEstateFilter = btn.dataset.reFilter;
           renderProperties();
         });
       });
@@ -1338,6 +1439,9 @@
       document.getElementById('searchAreaInput')?.addEventListener('input', renderProperties);
       document.getElementById('maxBudgetInput')?.addEventListener('input', renderProperties);
       document.getElementById('statusFilterSelect')?.addEventListener('change', renderProperties);
+      document.getElementById('searchCarInput')?.addEventListener('input', renderProperties);
+      document.getElementById('adminSearchInput')?.addEventListener('input', renderAdminTable);
+      document.getElementById('adminCategoryFilter')?.addEventListener('change', renderAdminTable);
       document.getElementById('resetSmartSearchBtn')?.addEventListener('click', () => {
         document.getElementById('searchAreaInput').value = '';
         document.getElementById('maxBudgetInput').value = '';
@@ -1405,14 +1509,15 @@
         e.preventDefault();
         const editId = document.getElementById('editPropertyId').value;
         const type = document.getElementById('propType').value;
-        const typeMap = { sale: 'تمليك', rent: 'إيجار عقاري', car: 'إيجار سيارات' };
-        const unitMap = { sale: 'ج.م', rent: 'ج.م / شهرياً', car: 'ج.م / يومياً' };
-        const manualUrl = document.getElementById('propImage').value.trim();
-        const allImages = [...currentUploadedGallery];
+        const typeMap = { sale: 'تمليك', rent: 'إيجار عقاري', finishing: 'تشطيبات', car: 'إيجار سيارات' };
+        const unitMap = { sale: 'ج.م', rent: 'ج.م / شهرياً', finishing: 'تقديري', car: 'ج.م / يومياً' };
+        const manualUrl = sanitizeMediaUrl(document.getElementById('propImage').value.trim(), '');
+        const allImages = currentUploadedGallery.map((u) => sanitizeMediaUrl(u, '')).filter(Boolean);
         if (manualUrl && !allImages.includes(manualUrl)) {
           allImages.unshift(manualUrl);
         }
         const coverImg = allImages[0] || DEFAULT_IMAGE;
+        const safeVideo = sanitizeMediaUrl(currentAttachedVideo, '');
 
         const payload = {
           id: editId || `BL-${Date.now().toString().slice(-5)}`,
@@ -1426,7 +1531,7 @@
           specs: document.getElementById('propSpecs').value.trim(),
           image: coverImg,
           images: allImages.length > 0 ? allImages : [coverImg],
-          video: currentAttachedVideo || '',
+          video: safeVideo,
           description: document.getElementById('propDesc').value.trim(),
           createdAt: Date.now()
         };
@@ -1454,7 +1559,7 @@
 
       // نسخ عنوان ورابط GPS المقر الرسمي بسهولة
       document.getElementById('copyAddressBtn')?.addEventListener('click', () => {
-        const addressText = 'مكتب بلانكا للتسويق العقاري - شارع أحمد السلاب، زهراء مدينة نصر: https://maps.app.goo.gl/W17b6orFnHg3PG5G8?g_st=ac';
+        const addressText = 'مكتب بلانكا للتسويق العقاري - شارع السلاب الرئيسي، زهراء مدينة نصر: https://maps.app.goo.gl/W17b6orFnHg3PG5G8?g_st=ac';
         const tempInput = document.createElement('input');
         tempInput.value = addressText;
         document.body.appendChild(tempInput);
@@ -1480,6 +1585,12 @@
 
       document.getElementById('mobileMenuBtn').addEventListener('click', () => {
         document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          document.getElementById('mobileMenu')?.classList.add('hidden');
+        });
       });
     });
   </script>
