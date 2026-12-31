@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLANCA | بلانكا</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Tajawal & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- إعدادات ألوان وخطوط Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Tajawal"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif']
+          },
+          colors: {
+            navyDeep: '#050B14',
+            navyCard: '#0A1424',
+            cyanGlow: '#38BDF8',
+            cyanDark: '#0EA5E9',
+            iceWhite: '#F8FAFC',
+            slateSoft: '#94A3B8'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- ملف التنسيقات المنفصل -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+  <!-- ===================================================================== -->
+  <!-- الجزء 1: شاشة التحميل السينمائية (Preloader) -->
+  <!-- ===================================================================== -->
+  <div id="blancaPreloader" class="fixed inset-0 z-[90] bg-navyDeep flex flex-col items-center justify-center px-6 overflow-hidden">
+    <div class="preloader-aura"></div>
+    <div class="relative z-10 flex flex-col items-center text-center logo-zoom-enter">
+      <svg width="108" height="108" viewBox="0 0 120 120" fill="none" class="mb-4">
+        <path d="M36 96V34L60 18L84 34V96" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="logo-stroke" />
+        <path d="M60 18V96M22 96H98" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" class="logo-stroke-delay" />
+        <path d="M48 56H54M66 56H72M48 70H54M66 70H72" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" class="logo-stroke-delay" />
+      </svg>
+      <h1 class="font-serif text-4xl sm:text-5xl font-bold tracking-[0.22em] text-iceWhite brand-fade-up">BLANCA</h1>
+      <p class="text-xs sm:text-sm font-extrabold tracking-[0.26em] text-cyanGlow mt-1.5 brand-fade-up-delay">بلانكــا للعقارات</p>
+      <div class="shimmer-bar mt-5 brand-fade-up-delay"></div>
+    </div>
+  </div>
+  <!-- ===================================================================== -->
+  <!-- الجزء 2: الهيدر الزجاجي العائم الفخم (Floating Capsule Header) -->
+  <!-- ===================================================================== -->
+  <header id="mainHeader" class="fixed top-4 left-0 right-0 z-50 px-4 sm:px-8">
+    <div class="max-w-6xl mx-auto relative floating-header-capsule rounded-full h-[68px] px-4 sm:px-6 flex items-center justify-between">
+      <!-- الشعار -->
+      <a href="#" class="flex items-center gap-3 nav-item-anim" style="transition-delay: 0.05s;">
+        <div class="w-10 h-10 rounded-full border border-cyanGlow/40 bg-navyDeep/80 flex items-center justify-center shadow-[0_0_20px_rgba(56,189,248,0.28)]">
+          <svg width="20" height="20" viewBox="0 0 120 120" fill="none">
+            <path d="M38 92V34L60 20L82 34V92" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M60 20V92M24 92H96" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-serif text-lg font-bold tracking-[0.18em] text-iceWhite">BLANCA</span>
+          <span class="block text-[9px] font-bold text-cyanGlow tracking-[0.2em]">بلانكــا</span>
+        </div>
+      </a>
+
+      <!-- روابط التنقل داخل كبسولة وسطية -->
+      <nav class="hidden lg:flex items-center gap-1 bg-navyDeep/55 border border-white/10 rounded-full p-1 text-xs font-bold text-slateSoft">
+        <a href="#real-estate" class="nav-pill-link nav-item-anim" style="transition-delay: 0.12s;">العقارات</a>
+        <a href="#finishing" class="nav-pill-link nav-item-anim" style="transition-delay: 0.18s;">التشطيبات</a>
+        <a href="#cars" class="nav-pill-link nav-item-anim" style="transition-delay: 0.24s;">السيارات</a>
+        <a href="#standards" class="nav-pill-link nav-item-anim" style="transition-delay: 0.30s;">معايير بلانكا</a>
+        <a href="#management" class="nav-pill-link nav-item-anim" style="transition-delay: 0.36s;">المقر والحجز</a>
+      </nav>
+
+      <!-- زر الاتصال الأساسي + زر الموبايل -->
+      <div class="flex items-center gap-2 nav-item-anim" style="transition-delay: 0.42s;">
+        <a
+          href="https://wa.me/201126610007?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%84%D8%A7%D9%86%D9%83%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-2.5 text-[11px] sm:text-xs font-black rounded-full btn-blanca-cyan whitespace-nowrap"
+        >
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span dir="ltr">01126610007</span>
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2.5 rounded-full border border-cyanGlow/30 bg-navyDeep/70 text-iceWhite" aria-label="فتح القائمة">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <div class="header-glow-line"></div>
+    </div>
+
+    <!-- قائمة الموبايل (الاسم فقط بدون أرقام أو أسهم) -->
+    <div id="mobileMenu" class="lg:hidden mt-3 max-w-6xl mx-auto floating-header-capsule rounded-[28px] p-2 space-y-1.5">
+      <a href="#real-estate" class="mobile-layer mobile-nav-link block px-4 py-3 rounded-2xl bg-navyDeep/60 border border-white/10 text-sm font-extrabold text-iceWhite hover:border-cyanGlow/40 hover:text-cyanGlow">العقارات</a>
+      <a href="#finishing" class="mobile-layer mobile-nav-link block px-4 py-3 rounded-2xl bg-navyDeep/60 border border-white/10 text-sm font-extrabold text-iceWhite hover:border-cyanGlow/40 hover:text-cyanGlow">أعمال التشطيبات</a>
+      <a href="#cars" class="mobile-layer mobile-nav-link block px-4 py-3 rounded-2xl bg-navyDeep/60 border border-white/10 text-sm font-extrabold text-iceWhite hover:border-cyanGlow/40 hover:text-cyanGlow">أسطول السيارات</a>
+      <a href="#standards" class="mobile-layer mobile-nav-link block px-4 py-3 rounded-2xl bg-navyDeep/60 border border-white/10 text-sm font-extrabold text-iceWhite hover:border-cyanGlow/40 hover:text-cyanGlow">معايير بلانكا</a>
+      <a href="#management" class="mobile-layer mobile-nav-link block px-4 py-3 rounded-2xl bg-navyDeep/60 border border-white/10 text-sm font-extrabold text-iceWhite hover:border-cyanGlow/40 hover:text-cyanGlow">المقر والحجز</a>
+    </div>
+  </header>
+  <!-- نهاية الهيدر  -->
+  <!-- بدايه الهيرو  -->
+
+  <main class="relative flex-1 pt-24 sm:pt-28 pb-4 sm:pb-6 px-3 sm:px-7">
+    <section class="max-w-6xl mx-auto hero-cinema-stage flex flex-col justify-between p-4 sm:p-7 lg:p-9">
+      <img
+        id="heroStageImg"
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
+        alt="واجهة بلانكا المعمارية"
+        class="hero-cinema-bg"
+        onerror="this.onerror=null;this.src='https://placehold.co/1600x900/0A1424/38BDF8?text=BLANCA+SIGNATURE';"
+      />
+      <div class="hero-cinema-vignette"></div>
+  
+      <div class="relative z-10 flex flex-wrap items-center justify-between gap-2">
+        <a
+          href="https://maps.google.com/?q=%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%A8+%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A+%D8%B2%D9%87%D8%B1%D8%A7%D8%A1+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D9%86%D8%B5%D8%B1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navyDeep/80 backdrop-blur-md border border-cyanGlow/40 text-iceWhite text-xs font-extrabold hover:border-cyanGlow transition"
+        >
+          <svg class="w-4 h-4 shrink-0 text-cyanGlow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+          </svg>
+          <span>شارع السلاب الرئيسي — زهراء مدينة نصر</span>
+        </a>
+  
+        <span class="px-3 py-1 rounded-full bg-cyanGlow/15 border border-cyanGlow/35 text-cyanGlow text-[11px] font-black backdrop-blur-md">
+          BLANCA SIGNATURE
+        </span>
+      </div>
+  
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-7 items-end mt-4 lg:mt-8">
+        <div class="lg:col-span-8 space-y-3 sm:space-y-4">
+          <p id="heroKicker" class="text-xs sm:text-sm font-black tracking-[0.22em] text-cyanGlow">
+            التسويق العقاري — بلانكا
+          </p>
+  
+          <h2 id="heroTitle" class="text-3xl sm:text-5xl lg:text-[56px] font-black leading-[1.08] text-iceWhite">
+            فخامة تُرى..
+            <span class="block text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite mt-1">
+              وقرار يُعاش
+            </span>
+          </h2>
+  
+          <p id="heroDesc" class="text-slateSoft text-sm sm:text-base leading-relaxed max-w-2xl">
+            وحدات سكنية وتجارية مختارة بعناية في مواقع حيوية مع متابعة تعاقدية واضحة.
+          </p>
+  
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a
+              id="heroWaBtn"
+              href="https://wa.me/201126610007?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%84%D8%A7%D9%86%D9%83%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-black btn-blanca-cyan"
+            >
+              <span id="heroCtaLabel">احجز معاينة عقارية</span>
+              <span>←</span>
+            </a>
+  
+            <a
+              id="heroSectionLink"
+              href="#real-estate"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-extrabold text-iceWhite bg-navyDeep/75 border border-white/20 hover:border-cyanGlow/50 backdrop-blur-md transition"
+            >
+              <span>الانتقال للقسم</span>
+            </a>
+          </div>
+        </div>
+  
+        <div id="heroTabsPanel" class="lg:col-span-4 floating-header-capsule rounded-3xl p-2.5 space-y-1.5">
+          <button type="button" data-hero-mode="real-estate" class="hero-tab-btn is-active w-full text-right px-3.5 py-2.5 rounded-2xl border border-white/10 transition">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="block text-sm font-black text-iceWhite">العقارات</span>
+                <span class="block text-[11px] text-slateSoft">تمليك، إيجار، ومقرات</span>
+              </div>
+              <span class="text-cyanGlow text-xs font-black">01</span>
+            </div>
+            <div class="hero-tab-progress"></div>
+          </button>
+  
+          <button type="button" data-hero-mode="finishing" class="hero-tab-btn w-full text-right px-3.5 py-2.5 rounded-2xl border border-white/10 transition">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="block text-sm font-black text-iceWhite">التشطيبات</span>
+                <span class="block text-[11px] text-slateSoft">تصميم وتنفيذ وإشراف</span>
+              </div>
+              <span class="text-cyanGlow text-xs font-black">02</span>
+            </div>
+            <div class="hero-tab-progress"></div>
+          </button>
+  
+          <button type="button" data-hero-mode="cars" class="hero-tab-btn w-full text-right px-3.5 py-2.5 rounded-2xl border border-white/10 transition">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="block text-sm font-black text-iceWhite">أسطول السيارات</span>
+                <span class="block text-[11px] text-slateSoft">تأجير يومي وشهري</span>
+              </div>
+              <span class="text-cyanGlow text-xs font-black">03</span>
+            </div>
+            <div class="hero-tab-progress"></div>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- نهاية الهيرو  -->
+  <!-- ===================================================================== -->
+<!-- الجزء 4: قسم العقارات السينمائي (Real Estate Section) -->
+<!-- ===================================================================== -->
+<section id="real-estate" class="relative py-20 sm:py-28 px-4 sm:px-7 overflow-hidden">
+  <div class="pointer-events-none absolute top-10 right-0 w-[460px] h-[460px] rounded-full bg-cyanGlow/10 blur-[140px]"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10">
+    <div class="reveal-cinema is-visible flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <div class="space-y-3 text-right">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyanGlow/12 border border-cyanGlow/30 text-cyanGlow text-[11px] font-black">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyanGlow animate-pulse"></span>
+          <span>BLANCA REAL ESTATE</span>
+        </span>
+        <h2 class="text-3xl sm:text-4xl lg:text-[44px] font-black text-iceWhite leading-tight">
+          مختارات بلانكا
+          <span class="text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite">العقارية</span>
+        </h2>
+        <p class="text-slateSoft text-sm sm:text-base max-w-xl">
+          تصفّح الوحدات بصور متعددة وفيديوهات حقيقية، مع عرض كامل لكل التفاصيل وتحديث فوري من لوحة التحكم.
+        </p>
+      </div>
+
+      <div class="flex flex-col items-start lg:items-end gap-2">
+        <span id="propertiesCount" class="text-xs font-extrabold text-cyanGlow">إجمالي الوحدات: 3</span>
+        <div id="propertyFilters" class="flex flex-wrap items-center gap-2">
+          <button type="button" data-filter="all" class="filter-pill-btn is-active px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">الكل</button>
+          <button type="button" data-filter="sale" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">تمليك</button>
+          <button type="button" data-filter="rent" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">إيجار</button>
+          <button type="button" data-filter="commercial" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">تجاري / إداري</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="propertiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<div id="mediaModal" class="fixed inset-0 z-50 bg-navyDeep/90 backdrop-blur-xl flex items-center justify-center p-4">
+  <div class="modal-shell relative w-full max-w-4xl rounded-[32px] border border-cyanGlow/30 bg-navyCard/95 overflow-hidden shadow-2xl">
+    <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-white/10">
+      <div>
+        <h3 id="modalTitle" class="text-sm sm:text-base font-black text-iceWhite">معاينة الوحدة</h3>
+        <span id="modalCounter" class="text-[11px] font-bold text-cyanGlow">1 / 1</span>
+      </div>
+      <button id="closeMediaModal" type="button" class="w-9 h-9 rounded-full bg-white/5 border border-white/15 text-iceWhite hover:border-cyanGlow/60 transition flex items-center justify-center font-black">
+        ✕
+      </button>
+    </div>
+
+    <div class="relative bg-black/60 h-[340px] sm:h-[480px] flex items-center justify-center">
+      <div id="modalStage" class="w-full h-full flex items-center justify-center"></div>
+      <button id="modalPrev" type="button" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-navyDeep/80 border border-white/20 text-iceWhite hover:border-cyanGlow transition">→</button>
+      <button id="modalNext" type="button" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-navyDeep/80 border border-white/20 text-iceWhite hover:border-cyanGlow transition">←</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- قسم التشطيبات -->
+<section id="finishing" class="relative py-16 sm:py-24 px-4 sm:px-7 overflow-hidden" dir="rtl">
+  <div class="pointer-events-none absolute top-14 left-1/4 w-[460px] h-[460px] rounded-full bg-cyanGlow/10 blur-[150px]"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10 space-y-10">
+    <div class="fn-reveal is-revealed flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="space-y-2.5 text-right">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyanGlow/12 border border-cyanGlow/35 text-cyanGlow text-[11px] font-black tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-cyanGlow animate-pulse"></span>
+          <span>BLANCA FINISHING &amp; FIT-OUT</span>
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-black text-iceWhite leading-tight">
+          أعمال التشطيبات
+          <span class="text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite">والهندسة</span>
+        </h2>
+        <p class="text-slateSoft text-sm sm:text-base max-w-xl">
+          باقات واضحة، جولات فيديو حقيقية، وإشراف هندسي يضمن لك جودة التنفيذ من أول متر.
+        </p>
+      </div>
+
+      <div class="flex flex-col items-start lg:items-end gap-2">
+        <span id="finishingCount" class="text-xs font-extrabold text-cyanGlow">إجمالي الباقات: 3</span>
+        <div id="finishingFilters" class="flex flex-wrap items-center gap-2">
+          <button type="button" data-filter="all" class="filter-pill-btn is-active px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">الكل</button>
+          <button type="button" data-filter="turnkey" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">تسليم مفتاح</button>
+          <button type="button" data-filter="semi" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">نصف تشطيب</button>
+          <button type="button" data-filter="commercial" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">تجاري / إداري</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="finishingGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div class="space-y-4">
+      <div class="fn-reveal is-revealed text-right">
+        <h3 class="text-xl sm:text-2xl font-black text-iceWhite">منهجية التنفيذ من أول متر</h3>
+      </div>
+      <div id="finishingTimeline" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+
+    <div id="finishingGuarantees" class="fn-reveal is-revealed"></div>
+  </div>
+</section>
+<!-- ====================================================================================== -->
+<!-- ====================================================================================== -->
+<!-- ====================================================================================== -->
+<!-- ====================================================================================== -->
+<!-- قسم السيارات -->
+<!-- ===================================================================== -->
+<!-- قسم أسطول السيارات (Cars Section) -->
+<!-- ===================================================================== -->
+<section id="cars" class="relative py-16 sm:py-24 px-4 sm:px-7 overflow-hidden" dir="rtl" aria-labelledby="carsHeading">
+  <div class="pointer-events-none absolute top-14 right-1/4 w-[460px] h-[460px] rounded-full bg-cyanGlow/10 blur-[150px]"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10 space-y-10">
+    <div class="reveal-cinema is-visible flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="space-y-2.5 text-right">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyanGlow/12 border border-cyanGlow/35 text-cyanGlow text-[11px] font-black tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-cyanGlow animate-pulse"></span>
+          <span>BLANCA FLEET &amp; VIP</span>
+        </span>
+        <h2 id="carsHeading" class="text-3xl sm:text-5xl font-black text-iceWhite leading-tight">
+          أسطول بلانكا
+          <span class="text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite">للسيارات</span>
+        </h2>
+        <p class="text-slateSoft text-sm sm:text-base max-w-xl">
+          سيارات مفحوصة ومجهزة للحجز اليومي والشهري والانتقالات الخاصة بأعلى معايير الراحة.
+        </p>
+      </div>
+
+      <div class="flex flex-col items-start lg:items-end gap-2">
+        <span id="carsCount" class="text-xs font-extrabold text-cyanGlow">إجمالي السيارات: 3</span>
+        <div id="carsFilters" class="flex flex-wrap items-center gap-2">
+          <button type="button" data-filter="all" class="filter-pill-btn is-active px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">الكل</button>
+          <button type="button" data-filter="daily" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">يومي</button>
+          <button type="button" data-filter="monthly" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">شهري</button>
+          <button type="button" data-filter="vip" class="filter-pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">VIP / مناسبات</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="carsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+<!-- ===================================================================== -->
+<!-- قسم معايير بلانكا (Standards Section) -->
+<!-- ===================================================================== -->
+<section id="standards" class="relative py-16 sm:py-24 px-4 sm:px-7 overflow-hidden" dir="rtl" aria-labelledby="standardsHeading">
+  <div class="pointer-events-none absolute top-14 left-1/4 w-[460px] h-[460px] rounded-full bg-cyanGlow/10 blur-[150px]"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10 space-y-10">
+    <div class="reveal-cinema is-visible flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="space-y-2.5 text-right">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyanGlow/12 border border-cyanGlow/35 text-cyanGlow text-[11px] font-black tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-cyanGlow animate-pulse"></span>
+          <span>BLANCA STANDARDS</span>
+        </span>
+        <h2 id="standardsHeading" class="text-3xl sm:text-5xl font-black text-iceWhite leading-tight">
+          معايير
+          <span class="text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite">بلانكا</span>
+        </h2>
+        <p class="text-slateSoft text-sm sm:text-base max-w-xl">
+          وضوح تعاقدي، معاينة واقعية، ومتابعة مستمرة في العقارات والتشطيبات والسيارات.
+        </p>
+      </div>
+    </div>
+
+    <div id="standardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+  </div>
+</section>
+<!-- ================================================================================ -->
+<!-- ================================================================================ -->
+<!-- ================================================================================ -->
+<!-- قسم المقر والحجز السينمائي الفخم -->
+<!-- قسم المقر والتواصل بنظام الكروت السينمائية -->
+<section id="management" class="relative py-24 px-4 sm:px-7 overflow-hidden" dir="rtl" aria-labelledby="hqCardsTitle">
+  <div class="hq-spotlight-orb"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10 space-y-8">
+    <div class="hq-reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-right">
+      <div class="space-y-2">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyanGlow/15 border border-cyanGlow/40 text-cyanGlow text-[11px] font-black tracking-widest">
+          <span class="w-2 h-2 rounded-full bg-cyanGlow animate-ping"></span>
+          <span>BLANCA HQ</span>
+        </span>
+        <h2 id="hqCardsTitle" class="text-3xl sm:text-5xl font-black text-iceWhite leading-tight">
+          بعض القرارات محتاجة قعدة..
+          <span class="text-transparent bg-clip-text bg-gradient-to-l from-cyanGlow via-sky-200 to-iceWhite">والباقي يبدأ بكلمة</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- كارت المقر والخريطة -->
+      <article class="hq-card hq-reveal rounded-[32px] p-6 sm:p-7 flex flex-col justify-between gap-6 text-right relative overflow-hidden" style="transition-delay: 80ms;">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+          alt="مقر بلانكا"
+          class="hq-card-bg"
+        />
+        <div class="hq-card-veil"></div>
+
+        <div class="relative z-10 space-y-3">
+          <span class="inline-flex items-center gap-1.5 text-[11px] font-black text-cyanGlow">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            <span>زهراء مدينة نصر</span>
+          </span>
+          <h3 class="text-2xl font-black text-iceWhite">السلاب الرئيسي</h3>
+          <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+            مقرنا مفتوح ليك تشوف الشغل على حقيقته، وتاخد قرارك بهدوء ووضوح.
+          </p>
+        </div>
+
+        <a
+          href="https://maps.app.goo.gl/bWgsGRNeo8fCK8cVA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="relative z-10 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-black btn-blanca-cyan"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+            <line x1="9" y1="3" x2="9" y2="18"/>
+            <line x1="15" y1="6" x2="15" y2="21"/>
+          </svg>
+          <span>افتح الخريطة</span>
+        </a>
+      </article>
+
+      <!-- كارت الخط الأساسي -->
+      <article class="hq-card hq-reveal rounded-[32px] p-6 sm:p-7 flex flex-col justify-between gap-6 text-right relative overflow-hidden" style="transition-delay: 180ms;">
+        <div class="relative z-10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black tracking-widest text-cyanGlow">LINE 01</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-cyanGlow shadow-[0_0_14px_#38BDF8]"></span>
+          </div>
+          <h3 class="text-2xl font-black text-iceWhite">تواصل مباشر</h3>
+          <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+            لو حابب تبدأ كلامك فوراً أو ترتب موعدك، اختار وسيلة التواصل اللي تريحك.
+          </p>
+        </div>
+
+        <div class="relative z-10 grid grid-cols-2 gap-3">
+          <a href="tel:01126610007" aria-label="اتصال" class="hq-dock-btn hq-dock-call">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>اتصال</span>
+          </a>
+          <a href="https://wa.me/201126610007?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%84%D8%A7%D9%86%D9%83%D8%A7" target="_blank" rel="noopener noreferrer" aria-label="واتساب" class="hq-dock-btn hq-dock-wa">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>واتساب</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- كارت الخط الاحتياطي -->
+      <article class="hq-card hq-reveal rounded-[32px] p-6 sm:p-7 flex flex-col justify-between gap-6 text-right relative overflow-hidden" style="transition-delay: 280ms;">
+        <div class="relative z-10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black tracking-widest text-cyanGlow">LINE 02</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_14px_#34D399]"></span>
+          </div>
+          <h3 class="text-2xl font-black text-iceWhite">تواصل مباشر</h3>
+          <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+            خط إضافي جاهز دايماً للرد السريع وإتمام التفاصيل في أي وقت.
+          </p>
+        </div>
+
+        <div class="relative z-10 grid grid-cols-2 gap-3">
+          <a href="tel:01155851718" aria-label="اتصال" class="hq-dock-btn hq-dock-call">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>اتصال</span>
+          </a>
+          <a href="https://wa.me/201155851718?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%84%D8%A7%D9%86%D9%83%D8%A7" target="_blank" rel="noopener noreferrer" aria-label="واتساب" class="hq-dock-btn hq-dock-wa">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>واتساب</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ============================================================================================ -->
+<!-- ============================================================================================ -->
+<!-- ============================================================================================ -->
+<!-- ============================================================================================ -->
+<!-- الفوتر السينمائي العائم -->
+<!-- فوتر بلانكا المرتب -->
+<footer id="mainFooter" class="relative px-4 sm:px-7 pt-6 pb-10 overflow-hidden" dir="rtl">
+  <div class="max-w-6xl mx-auto relative blanca-footer-lux rounded-[34px] px-6 py-7 sm:px-9 sm:py-8">
+    <div class="blanca-footer-aura"></div>
+
+    <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-center gap-6 text-center">
+      <!-- يمين: اللوجو والاسم -->
+      <div class="lg:col-span-3 flex items-center justify-center lg:justify-start gap-3">
+        <div class="w-12 h-12 rounded-full border border-cyanGlow/50 bg-navyDeep/90 flex items-center justify-center shrink-0 shadow-[0_0_24px_rgba(56,189,248,0.22)]">
+          <svg width="24" height="24" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M38 92V34L60 20L82 34V92" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M60 20V92M24 92H96" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="text-right leading-tight">
+          <span class="block font-serif text-xl font-bold tracking-[0.2em] text-iceWhite">BLANCA</span>
+          <span class="block text-[10px] font-extrabold text-cyanGlow tracking-[0.18em]">بلانكــا</span>
+        </div>
+      </div>
+
+      <!-- النص: جملة قصيرة وقوية وتحتها الحقوق والسنة التلقائية -->
+      <div class="lg:col-span-6 space-y-2">
+        <p class="text-sm sm:text-base font-extrabold text-iceWhite tracking-wide">
+          المكان الصح يبدأ بثقة.. ويكمل بتفاصيل تعيش.
+        </p>
+        <p class="text-xs text-slateSoft font-medium">
+          © <span id="blancaFooterYear"></span> بلانكا — جميع الحقوق محفوظة
+        </p>
+      </div>
+
+      <!-- الشمال: رؤية للإبداع بتصميم جذاب -->
+      <div class="lg:col-span-3 flex justify-center lg:justify-end">
+        <div class="blanca-vision-badge">
+          <span class="blanca-vision-dot"></span>
+          <div class="text-right leading-tight">
+            <span class="block text-[10px] text-slateSoft font-bold">تطوير بواسطة</span>
+            <strong class="block text-sm font-black text-cyanGlow tracking-wide">رؤية للإبداع</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-glow-line"></div>
+  </div>
+</footer>
+  <!-- ============================================================================== -->
+  <!-- ------------------------------------------------------------------------- -->
+  <!-- ****************************************************************************** -->
+  <!-- ============================================================================== -->
+  <!-- مودال لوحة تحكم بلانكا المخفية -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- ملف الجافاسكريبت المنفصل -->
+  <script src="script.js"></script>
+</body>
+</html>
